@@ -14,6 +14,7 @@
   <img src="https://img.shields.io/badge/Unity-6000.0.71f1-black?style=flat-square&logo=unity" alt="Unity 6000.0.71f1">
   <img src="https://img.shields.io/badge/Module-1.0.2-green?style=flat-square" alt="Module 1.0.2">
   <img src="https://img.shields.io/badge/Architecture-x64-blue?style=flat-square" alt="Windows x64">
+  <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT License">
 </p>
 
 <p align="center">
@@ -65,3 +66,9 @@ To remove the module, close the game and delete `winhttp.dll`.
 
 Independent rework of the original **PhasBypass 0.4** idea. Uses **MinHook 1.3.4**.
 Not affiliated with Kinetic Games or Unity.
+
+## License
+
+MIT © 2026 fezya011 — see [LICENSE](LICENSE).
+
+MinHook is included under its own license — [third_party/minhook/LICENSE.txt](third_party/minhook/LICENSE.txt).
