@@ -1,0 +1,55 @@
+{
+  "module": {
+    "name": "PhasBypass-Reloaded",
+    "version": "1.0.2",
+    "architecture": "x64",
+    "sha256": "b064fccfc1eaa7ee7f86f2d31be7d35f9588e7245d4a25fa4348b79e8f7fa8e0",
+    "size": 167936,
+    "logging": "disabled (no bypass-log.txt)",
+    "winhttp_exports": [
+      "WinHttpCloseHandle",
+      "WinHttpConnect",
+      "WinHttpGetIEProxyConfigForCurrentUser",
+      "WinHttpGetProxyForUrl",
+      "WinHttpOpen",
+      "WinHttpOpenRequest",
+      "WinHttpQueryDataAvailable",
+      "WinHttpQueryHeaders",
+      "WinHttpReadData",
+      "WinHttpReceiveResponse",
+      "WinHttpSendRequest",
+      "WinHttpSetOption"
+    ]
+  },
+  "verified_target": {
+    "game_directory": "D:\\Phasmophobia (739630)test",
+    "reported_game_version": "0.21.0.1",
+    "brief_version": "0.21.1.0",
+    "unity_version": "6000.0.71f1 (907bc2d768b5)",
+    "gameassembly_sha256": "47ffa8851033a8575cd4dec5831c3f6007bd66ecde111b6e7576d76e0f86a4fa",
+    "phasmophobia_exe_sha256": "2b4c7c36efa80d4da8e73d13425b7e07a085abca578eb9ab1dc035b6f2c93c6a",
+    "splash_branch_rva": "0xAF5833",
+    "splash_branch_target_rva": "0xAF5A01",
+    "splash_branch_bytes_replaced": 6,
+    "method_rvas": {
+      "UnityEngine.Diagnostics.Utils.ForceCrash": "0x54D2A50",
+      "UnityEngine.Application.Quit(int)": "0x541F050",
+      "UnityEngine.Application.Quit()": "0x541F090",
+      "System.IO.File.Exists(string)": "0x42511C0",
+      "System.IO.Directory.Exists(string)": "0x424A930"
+    }
+  },
+  "latest_check": {
+    "date": "2026-12-29",
+    "game_directory": "D:\\Phasmophobia (739630)\\BepInEx-Test-0.21",
+    "loader": "BepInEx 6 / LynxLoader + LuxonServer",
+    "result": "Main_Menu Holiday reached; bypass-log.txt not created"
+  },
+  "verified_with": {
+    "melonloader": "0.7.2",
+    "melonloader_proxy": "version.dll",
+    "dotnet_runtime": "6",
+    "test_mod": "PhasmoSkipWarnings 0.21.1.0",
+    "result": "Historical build 1.0.1 check with logging enabled: Main_Menu reached; 1 Mod loaded; bypass-log markers present"
+  }
+}

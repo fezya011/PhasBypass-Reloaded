@@ -1,0 +1,14 @@
+LIBRARY PhasBypass-Reloaded
+EXPORTS
+    WinHttpCloseHandle
+    WinHttpConnect
+    WinHttpGetIEProxyConfigForCurrentUser
+    WinHttpGetProxyForUrl
+    WinHttpOpen
+    WinHttpOpenRequest
+    WinHttpQueryDataAvailable
+    WinHttpQueryHeaders
+    WinHttpReadData
+    WinHttpReceiveResponse
+    WinHttpSendRequest
+    WinHttpSetOption

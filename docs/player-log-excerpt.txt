@@ -1,0 +1,5 @@
+﻿Player.log excerpt: main menu marker
+-----------------------------------
+L6: Initialize engine version: 6000.0.71f1 (907bc2d768b5)
+L67: SplashScreen:Awake()
+L4029: Set active scene to Main_Menu None

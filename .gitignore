@@ -1,0 +1,6 @@
+build/
+build.log
+*.user
+*.suo
+.vs/
+bypass-log.txt

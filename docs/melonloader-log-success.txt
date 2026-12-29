@@ -1,0 +1,69 @@
+
+[18:31:01.001] ------------------------------
+[18:31:01.003] MelonLoader v0.7.2 Open-Beta
+[18:31:01.004] OS: Windows 11
+[18:31:01.005] Hash Code: 09E2622405BA057EBDDA8F5A9CE473452BE7A9372274C1EA6CD43016C264C80E
+[18:31:01.005] ------------------------------
+[18:31:01.005] Game Type: Il2cpp
+[18:31:01.005] Game Arch: x64
+[18:31:01.006] ------------------------------
+[18:31:01.006] Command-Line: 
+[18:31:01.006] ------------------------------
+[18:31:01.006] Core::BasePath = D:\Phasmophobia (739630)test
+[18:31:01.007] Game::BasePath = D:\Phasmophobia (739630)test
+[18:31:01.007] Game::DataPath = D:\Phasmophobia (739630)test\Phasmophobia_Data
+[18:31:01.008] Game::ApplicationPath = D:\Phasmophobia (739630)test\Phasmophobia.exe
+[18:31:01.008] Runtime Type: net6
+[18:31:01.171] ------------------------------
+[18:31:01.171] Game Name: Phasmophobia
+[18:31:01.171] Game Developer: Kinetic Games
+[18:31:01.173] Unity Version: 6000.0.71f1
+[18:31:01.173] Game Version: 0.21.0.1
+[18:31:01.174] ------------------------------
+
+[18:31:02.094] Preferences Loaded!
+
+[18:31:02.125] Loading UserLibs...
+[18:31:02.128] 0 UserLibs loaded.
+
+[18:31:02.128] Loading Plugins...
+[18:31:02.135] 0 Plugins loaded.
+
+[18:31:05.384] Loading Il2CppAssemblyGenerator...
+[18:31:05.516] [Il2CppAssemblyGenerator] Contacting RemoteAPI...
+[18:31:06.280] [Il2CppAssemblyGenerator] RemoteAPI.DumperVersion = null
+[18:31:06.280] [Il2CppAssemblyGenerator] RemoteAPI.ObfuscationRegex = null
+[18:31:06.281] [Il2CppAssemblyGenerator] RemoteAPI.MappingURL = null
+[18:31:06.281] [Il2CppAssemblyGenerator] RemoteAPI.MappingFileSHA512 = null
+[18:31:06.286] [Il2CppAssemblyGenerator] Using Cpp2IL Version: 2022.1.0-pre-release.21
+[18:31:06.286] [Il2CppAssemblyGenerator] Using Il2CppInterop Version = 1.5.1+dbaf825aab891ff1e1627bea691bde0a81d1ad98
+[18:31:06.287] [Il2CppAssemblyGenerator] Using Unity Dependencies Version = 6000.0.71
+[18:31:06.287] [Il2CppAssemblyGenerator] Using Deobfuscation Regex = null
+[18:31:06.288] [Il2CppAssemblyGenerator] Cpp2IL is up to date.
+[18:31:06.288] [Il2CppAssemblyGenerator] Cpp2IL.Plugin.StrippedCodeRegSupport is up to date.
+[18:31:06.289] [Il2CppAssemblyGenerator] UnityDependencies is up to date.
+[18:31:06.290] [Il2CppAssemblyGenerator] Checking GameAssembly...
+[18:31:06.682] [Il2CppAssemblyGenerator] Assembly is up to date. No Generation Needed.
+
+[18:31:06.684] Loading Mods...
+[18:31:06.722] ------------------------------
+[18:31:06.724] Melon Assembly loaded: '.\Mods\PhasmoSkipWarnings.dll'
+[18:31:06.724] SHA256 Hash: '530EE7DD23F4ADE1761309F5FFD6E916C95AB28C35371F017F8A1B71F1BE4AB8'
+[18:31:06.737] ==Normal users can ignore this warning==
+Melon 'PhasmoSkipWarnings' by 'PadhiyDyx' has version '0.21.1.0' which does not use the Semantic Versioning format. Versions using formats other than the Semantic Versioning format will not be supported in the future versions of MelonLoader.
+For more details, see: https://semver.org
+
+[18:31:07.974] ------------------------------
+[18:31:07.975] PhasmoSkipWarnings v0.21.1.0
+[18:31:07.975] by PadhiyDyx
+[18:31:07.976] Assembly: PhasmoSkipWarnings.dll
+[18:31:07.976] ------------------------------
+[18:31:07.977] ------------------------------
+[18:31:07.977] 1 Mod loaded.
+
+[18:31:11.954] [Il2CppInterop] Class::Init signatures have been exhausted, using a substitute!
+[18:31:15.507] [Il2CppInterop] Registered mono type MelonLoader.Support.MonoEnumeratorWrapper in il2cpp domain
+[18:31:15.621] Support Module Loaded: D:\Phasmophobia (739630)test\MelonLoader\Dependencies\SupportModules\Il2Cpp.dll
+[18:31:17.992] [Il2CppInterop] Registered mono type MelonLoader.Support.SM_Component in il2cpp domain
+[18:31:18.003] Registered mono icall UnityEngine.Transform::SetAsLastSibling in il2cpp domain
+[18:31:18.973] [PhasmoSkipWarnings] Вступительная заставка пропущена.

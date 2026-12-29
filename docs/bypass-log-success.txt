@@ -1,0 +1,44 @@
+[18:31:00.466] [12680] PhasBypass-Reloaded loaded
+[18:31:00.470] [12680] Module: D:\Phasmophobia (739630)test\WINHTTP.dll
+[18:31:00.470] [12680] Process: D:\Phasmophobia (739630)test\Phasmophobia.exe
+[18:31:00.560] [12680] GameAssembly base: 0x00007FFAA4BC0000
+[18:31:01.156] [12680] GameAssembly SHA256: 47ffa8851033a8575cd4dec5831c3f6007bd66ecde111b6e7576d76e0f86a4fa
+[18:31:01.156] [12680] Build ID matched known table entry: GameAssembly 47ffa8851033a8575cd4dec5831c3f6007bd66ecde111b6e7576d76e0f86a4fa
+[18:31:01.320] [12680] SplashScreen.Start branch NOPed: GameAssembly+0xAF5833 -> +0xAF5A01 (jne rel32 0x1C8, 6 bytes)
+[18:31:01.320] [12680] IL2CPP domain ready: 0x00000265C3302FC0
+[18:31:01.320] [12680] Hook target: ForceCrash at GameAssembly+0x54D2A50
+[18:31:01.320] [12680] Hook target: Application.Quit(int) at GameAssembly+0x541F050
+[18:31:01.320] [12680] Hook target: Application.Quit() at GameAssembly+0x541F090
+[18:31:01.320] [12680] Hook target: File.Exists at GameAssembly+0x42511C0
+[18:31:01.320] [12680] Hook target: Directory.Exists at GameAssembly+0x424A930
+[18:31:01.494] [12680] Hooks installed: 5/5 (ForceCrash, Application.Quit x2, File.Exists, Directory.Exists)
+[18:31:18.726] [15780] ForceCrash suppressed (category=2)
+[18:31:18.726] [15780] Application.Quit suppressed
+[18:31:18.726] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\version.dll
+[18:31:18.726] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\winhttp.dll
+[18:31:18.726] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\winmm.dll
+[18:31:18.726] [15780] Directory.Exists filtered: D:\Phasmophobia (739630)test\MelonLoader
+[18:31:18.729] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\version.dll
+[18:31:18.729] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\winhttp.dll
+[18:31:18.729] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\winmm.dll
+[18:31:18.969] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\version.dll
+[18:31:18.969] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\winhttp.dll
+[18:31:18.969] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\winmm.dll
+[18:31:18.969] [15780] Directory.Exists filtered: D:\Phasmophobia (739630)test\MelonLoader
+[18:31:18.971] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\version.dll
+[18:31:18.971] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\winhttp.dll
+[18:31:18.971] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\winmm.dll
+[18:31:23.799] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\version.dll
+[18:31:23.799] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\winhttp.dll
+[18:31:23.799] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\winmm.dll
+[18:31:23.800] [15780] Directory.Exists filtered: D:\Phasmophobia (739630)test\MelonLoader
+[18:31:23.800] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\version.dll
+[18:31:23.800] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\winhttp.dll
+[18:31:23.800] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\winmm.dll
+[18:31:25.930] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\version.dll
+[18:31:25.930] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\winhttp.dll
+[18:31:25.930] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\winmm.dll
+[18:31:25.930] [15780] Directory.Exists filtered: D:\Phasmophobia (739630)test\MelonLoader
+[18:31:25.931] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\version.dll
+[18:31:25.931] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\winhttp.dll
+[18:31:25.931] [15780] File.Exists filtered: D:\Phasmophobia (739630)test\winmm.dll
